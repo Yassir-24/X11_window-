@@ -45,6 +45,7 @@ int main(void){
 		XCheckWindowEvent(display, window, KeyPressMask, event);
 		if(event->type == KeyPress){
 			XDestroyWindow(display,window);
+			window_is_open = false;
 		}
 	}
 
